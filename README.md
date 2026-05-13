@@ -1,4 +1,4 @@
-# Cloak Circuits 🧬
+# Cloak Circuits
 
 The Zero-Knowledge circuits and cryptographic proving system for the Cloak protocol.
 
