@@ -1,0 +1,16 @@
+{
+  "name": "cloak-circuits",
+  "version": "0.1.0",
+  "description": "ZK circuits for Cloak Privacy Layer",
+  "scripts": {
+    "compile": "circom circuits/withdraw.circom --r1cs --wasm --sym --c",
+    "test": "mocha tests/*.js"
+  },
+  "dependencies": {
+    "snarkjs": "^0.7.0"
+  },
+  "devDependencies": {
+    "chai": "^4.3.7",
+    "mocha": "^10.2.0"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules
+*.r1cs
+*.wasm
+*.sym
+*.zkey
+vkey.json
+proof.json
+witness.wtns
+pot*.ptau
